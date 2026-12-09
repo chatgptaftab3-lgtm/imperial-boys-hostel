@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "Imperial Boys Hostel",
+    "slug": "imperial-boys-hostel",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.imperialboyshostel.admin"
+    },
+    "plugins": [
+      "expo-status-bar",
+      "@react-native-community/datetimepicker"
+    ]
+  }
+}
